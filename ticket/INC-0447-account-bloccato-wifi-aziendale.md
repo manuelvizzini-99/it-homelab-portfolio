@@ -16,7 +16,7 @@ Alle 12:44 l'utente chiama da un cellulare **non in rubrica** (347 123 4567): da
 ## Verifica dell'identità
 - Richiesta di mandare la password su WhatsApp **rifiutata** (non si inviano password, tanto meno su canali personali).
 - Numero del chiamante non presente in rubrica → **richiamata** al cellulare aziendale preso dalla rubrica (335 123 4567); l'utente era nel piazzale, quindi non all'interno 2105). Identità confermata.
-- In rubrica e in AD c'erano omonimi (Giuseppa La Rosa, Contabilità; Giuseppe Larosa, Commerciale) → scelto l'utente per **reparto e nome di accesso**.
+- In rubrica e in AD c'erano omonimi (Giuseppa La Rosa, Contabilità; Giuseppe Larosa, Commerciale) → scelto l'utente per **reparto e nome di accesso**..
 
 ## Diagnosi
 - **AD, scheda Account:** "L'account è attualmente bloccato"; **Account disabilitato: no** → sblocco consentito all'Help Desk; scadenza account: mai.

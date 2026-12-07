@@ -2,7 +2,7 @@
 
 **Ticket:** INC-0447 · **Data:** 01/12/2026 · **Livello:** 3 (simulazione)
 **Azienda:** Trinacria Logistica · **Utente:** Giuseppe La Rosa (Magazzino, responsabile) · `g.larosa`
-**Cellulare aziendale (rubrica):** 335 604 2178 · **Interno:** 2105
+**Cellulare aziendale (rubrica):** 335 123 4567 · **Interno:** 2105
 **Priorità:** Alta (DDT da approvare prima della partenza del camion delle 13:15)
 
 ## Le mie 3 righe
@@ -11,11 +11,11 @@
 3. **Definitiva**, perché abbiamo sbloccato l'account e, sul dispositivo, dimenticato la vecchia password e ricollegato con la nuova.
 
 ## Sintomo (versione completa)
-Alle 12:44 l'utente chiama da un cellulare **non in rubrica** (347 812 5590): dal tablet il gestionale dice "account bloccato". Chiede di resettare la password e di mandargliela **su WhatsApp**. Dopo il primo sblocco (13:02) l'account si **riblocca alle 13:09**.
+Alle 12:44 l'utente chiama da un cellulare **non in rubrica** (347 123 4567): dal tablet il gestionale dice "account bloccato". Chiede di resettare la password e di mandargliela **su WhatsApp**. Dopo il primo sblocco (13:02) l'account si **riblocca alle 13:09**.
 
 ## Verifica dell'identità
 - Richiesta di mandare la password su WhatsApp **rifiutata** (non si inviano password, tanto meno su canali personali).
-- Numero del chiamante non presente in rubrica → **richiamata** al cellulare aziendale preso dalla rubrica (335 604 2178; l'utente era nel piazzale, quindi non all'interno 2105). Identità confermata.
+- Numero del chiamante non presente in rubrica → **richiamata** al cellulare aziendale preso dalla rubrica (335 123 4567); l'utente era nel piazzale, quindi non all'interno 2105). Identità confermata.
 - In rubrica e in AD c'erano omonimi (Giuseppa La Rosa, Contabilità; Giuseppe Larosa, Commerciale) → scelto l'utente per **reparto e nome di accesso**.
 
 ## Diagnosi
